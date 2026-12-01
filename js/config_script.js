@@ -2,8 +2,15 @@ const viewer = document.querySelector('#mk5');
 const wheelLayer = document.querySelector('#wheel-layer');
 const swatches = document.querySelectorAll('.color');
 const wheelButtons = document.querySelectorAll('.wheel');
+const startImage = document.querySelector('#start-image');
+const engineSound = document.querySelector('#engine-sound');
+
 
 let currentPaintColor = null;
+
+startImage.addEventListener('click', () => {
+  engineSound.play();
+});
 
 function applyPaintColor() {
   if (!currentPaintColor || !viewer.model) return;
