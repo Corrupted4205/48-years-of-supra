@@ -1,0 +1,473 @@
+    @font-face {
+     font-family: toyotaType;
+     src: url('../fonts/Toyota-Type.ttf');
+}
+ 
+    body {
+     background-image: none;
+     background-color: #f7f7f7;
+     font-family: toyotaType, verdana;
+     text-align: center;
+     margin: 0;
+     padding: 0;
+     animation-name: body;
+     animation-duration: 1s;
+     animation-fill-mode: forwards;
+
+}
+
+    .logo {
+     height: 90px;
+     width: 95px;
+}
+
+    .navigation ul {
+     position: fixed;
+     box-sizing: border-box;
+     z-index: 99;
+     height: 70px;
+     width: 100%;
+     background-color: #ffffff;
+     border: 1px solid gray;
+     margin: auto;
+     padding-right: 20px;   
+     list-style: none;                      
+     display: flex;
+     align-items: center;
+     justify-content: flex-end;
+}
+
+    .navigation li a {
+     display: block;
+     color: black;
+     font-size: 20px;
+     width: 100px;
+     padding: 20px;
+     text-decoration: none;
+     text-align: center;
+     transition-duration: 0.4s;
+}
+
+    .navigation li:last-child a {
+     display: block;
+     color: black;
+     font-size: 20px;
+     width: 150px;
+     padding: 20px;
+     text-decoration: none;
+     text-align: center;
+     transition-duration: 0.4s;
+}
+
+
+    .navigation li a:hover {
+     background-color: #bababa;
+     font-size: 23px;
+     padding-top: 17px;
+     padding-bottom: 17px;
+}
+
+    .navigation a.active {
+     padding-top: 17px;
+     padding-bottom: 17px;
+     animation-name: selectedTab;
+     animation-duration: 0.4s;
+     animation-fill-mode: forwards;
+}
+
+    @keyframes selectedTab {
+     0% {color: none;}
+     100% {color: red;}
+}
+
+    .container {
+     display: flex;
+     position: relative;
+     height: 850px;
+     overflow: hidden;
+     justify-content: center
+}
+
+
+    .bg-video {
+     position: absolute;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 100%;
+     object-fit: cover;
+     z-index: 0;
+}
+
+    .container::after {
+     content: "";
+     position: absolute;
+     inset: 0;
+     background: linear-gradient(
+       to bottom,
+       rgba(0, 0, 0, 1.0) 10%,
+       rgba(0, 0, 0, 0.0) 80%
+       );
+     z-index: 1;
+     pointer-events: none;
+}
+
+    .top-text {
+     position: absolute;
+     z-index: 2;
+     text-align: center;
+     margin-top: 10px;
+     color: white;
+     height: 1000px;
+     width: 100%;
+     padding-top: 80px;
+}
+
+    .top-text h1 {
+     text-align: center;
+     color: white;
+     margin: 0;
+     font-size: clamp(20px, 9vw, 200px);
+}
+
+    .description {
+     text-align: center;
+     color: white;
+     font-size: clamp(15px, 3vw, 55px);
+     margin: -15px 0 0 0;
+}
+      
+    .logo {
+     position: absolute;
+     text-align: center;
+     height: 400px;
+     width:400px;
+     top: 150px;
+}
+
+    .body {
+     display: flex;
+     box-sizing: border-box;
+     background-image: linear-gradient(to top,
+     rgba(255, 255, 255, 1.0) 20%,
+     rgba(255, 255, 255, 0.0) 100%
+     ), url("../media/images/workshop.png");
+     background-color: rgba(255, 255, 255, 0.9);
+     background-blend-mode: lighten;
+     background-repeat: no-repeat;
+     background-position: center;
+     background-size: cover;
+     text-align: center;
+     width: 100%;
+     padding: 20px;
+     flex-wrap: wrap;
+}
+
+    .body-heading {
+     color: black;
+     padding: 0;
+     margin: 2px;
+     height: 50px;
+     width: 100%;
+}
+
+    .car-container {
+     display: flex;
+     box-sizing: border-box;
+     background-color: none;
+     text-align: center;
+     row-gap: 50px;
+     column-gap: 75px;
+     width: 100%;
+     padding: 25px 100px 25px 100px;
+     justify-content: flex-start;
+     flex-wrap: wrap;
+}
+
+    .car-card {
+     background-color: #ffffff;
+     box-shadow: 3px 9px 23px 0px rgba(0, 0, 0, 0.24);
+     text-align: center;
+     height: 350px;
+     width: 300px;
+     padding: 20px;
+     transform: skewX(-15deg);
+     transition-duration: 0.4s;
+}
+
+    .car-card a {
+     color: black;
+     text-decoration: none;
+}
+
+    .navigation img {
+     position: fixed;
+     display: block;
+     z-index: 100;
+     height: auto;
+     width: 100px;
+     top: 0;
+     left: 75px;
+}
+
+    .car-content {
+     display: flex;
+     flex-direction: column;
+     align-items: flex-start;
+     height: 100%;
+     width: 100%;
+     transform: skewX(15deg);
+}
+
+    .car-img-slot {
+     display: flex;
+     height: 150px;
+     width: 100%;
+     justify-content: center;
+     align-items: center;
+}
+
+    .car-content img {
+     height: auto;
+     width: 100%;
+     object-fit: contain;
+     margin-left: 50px;
+}
+
+    .car-content h2 {
+     align-self: center;
+     text-align: center;
+     margin-top: -10px;
+}
+
+    .info1 {
+     margin-left: 0px;
+}
+
+    .info2 {
+    margin-top: -10px;
+     margin-left: -10px;
+}
+
+    .info3 {
+    margin-top: -10px;
+     margin-left: -20px;
+}
+
+    .car-content b {
+     color: red;
+}
+
+    .car-card:hover {
+     transform: skewX(-15deg) scale(1.05);
+     cursor: pointer;
+}
+
+    footer {
+     display: flex;
+     background-image: linear-gradient(to top, rgba(0, 0, 0, 1.0), rgba(0, 0, 0, 0.0)), url("../media/images/widebody_mk5.png");
+     background-color: rgba(0, 0, 0, 0.8);
+     background-blend-mode: darken;
+     background-repeat: no-repeat;
+     background-position: center;
+     background-size: cover;
+     color: white;
+     height: 575px;
+     padding: 30px;
+     padding-bottom: 10px;
+     justify-content: center;
+     flex-wrap: wrap;
+}
+    .credits {
+     color: white;
+     padding: 0;
+     margin: 2px;
+     height: 50px;
+     width: 100%;
+}
+
+    .row {
+     display: block;
+     background-color: none;
+     height: 350px;
+     width: 350px;
+     margin: 20px;
+     text-align: left;
+}
+
+    .row a {
+     color: white;
+     text-decoration: none;
+     transition-duration: 0.4s;
+}
+
+    .row a:hover {
+     color: #d71920;
+}
+
+    .rw3 {
+     display: block;
+     background-color: red;
+     height: 300px;
+     width: 400px;
+     margin: 20px;
+
+}
+
+    hr {
+     height: 1px;
+     width: 100%;
+}
+
+    .design-accent1 {
+     position: absolute;
+     z-index: 7;
+     background-color: #d71920;
+     border-left: 2px solid white;
+     border-right: 2px solid white;
+     top: 580px;
+     right: -145px;
+     margin: auto;
+     height: 100px;
+     width: 100px;
+     rotate: 30deg;
+     transform-origin: top;
+     animation-name: designItem1;
+     animation-delay: 1s;
+     animation-duration: 1s;
+     animation-fill-mode: forwards;
+
+}
+
+    .design-accent2 {
+     position: absolute;
+     z-index: 5;
+     background-color: #F36F21;
+     border-left: 2px solid white;
+     border-right: 2px solid white;
+     top: 415px;
+     right: -150px;
+     margin: auto;
+     height: 100px;
+     width: 100px;
+     rotate: 30deg;
+     transform-origin: top;
+     animation-name: designItem2;
+     animation-delay: 1.5s;
+     animation-duration: 1s;
+     animation-fill-mode: forwards;
+
+}
+
+    .design-accent3 {
+     position: absolute;
+     z-index: 3;
+     background-color: #FDB913;
+     border-left: 2px solid white;
+     border-right: 2px solid white;
+     top: 315px;
+     right: -140px;
+     margin: auto;
+     height: 100px;
+     width: 75px;
+     rotate: 30deg;
+     transform-origin: top;
+     animation-name: designItem3;
+     animation-delay: 2s;
+     animation-duration: 1s;
+     animation-fill-mode: forwards;
+
+}
+
+    .design-accent4 {
+     position: absolute;
+     z-index: 6;
+     background-color: #d71920;
+     border-top: 2px solid white;
+     border-bottom: 2px solid white;
+     bottom: -2px;
+     right: -100px;
+     margin: auto;
+     height: 25px;
+     width: 100px;
+     transform-origin: right;
+     animation-name: designItem4;
+     animation-delay: 1.5s;
+     animation-duration: 2s;
+     animation-fill-mode: forwards;
+
+}
+
+    .design-accent5 {
+     position: absolute;
+     z-index: 4;
+     background-color: #F36F21;
+     border-top: 2px solid white;
+     border-bottom: 2px solid white;
+     bottom: 18px;
+     right: -100px;
+     margin: auto;
+     height: 25px;
+     width: 100px;
+     transform-origin: right;
+     animation-name: designItem5;
+     animation-delay: 2s;
+     animation-duration: 2s;
+     animation-fill-mode: forwards;
+
+}
+
+    .design-accent6 {
+     position: absolute;
+     z-index: 2;
+     background-color: #FDB913;
+     border-top: 2px solid white;
+     border-bottom: 2px solid white;
+     bottom: 28px;
+     right: -100px;
+     margin: auto;
+     height: 25px;
+     width: 100px;
+     transform-origin: right;
+     animation-name: designItem6;
+     animation-delay: 2.5s;
+     animation-duration: 2s;
+     animation-fill-mode: forwards;
+
+}
+
+    @keyframes designItem1 {
+     0% {transform: scaleY(0);}
+     100% {transform: scaleY(4);}
+}
+
+    @keyframes designItem2 {
+     0% {transform: scaleY(0);}
+     100% {transform: scaleY(6);}
+}
+
+    @keyframes designItem3 {
+     0% {transform: scaleY(0);}
+     100% {transform: scaleY(7);}
+}
+
+    @keyframes designItem4 {
+     0% {transform: scaleX(0);}
+     100% {transform: scaleX(100);}
+}
+      
+    @keyframes designItem5 {
+     0% {transform: scaleX(0);}
+     100% {transform: scaleX(100);}
+}
+      
+    @keyframes designItem6 {
+     0% {transform: scaleX(0);}
+     100% {transform: scaleX(100);}
+}
+      
+
+    @keyframes body {
+     0% {opacity: 0;}
+     100% {opacity: 1;}
+}

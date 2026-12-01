@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>48 Years of Supra - Configurator MK5</title>
+  <link rel="stylesheet" href="../css/mk5_config_style.css">
+  <meta name="description" content="&lt;model-viewer&gt; template">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
+  <script type="module" src="../js/config_script.js"></script>
+</head>
+<body>
+  <div class="exit">
+    <a href="config.html"><b><i>&#8592; Back to Configurator</i></b></a>
+  </div>
+  <div class="body-content">
+    <div class="configurator-panel">
+      <div class="configurator-content">
+        <h1>MK5 Supra</h1>
+        <h2>Paint</h2>
+        <div class="color-panel">
+          <button class="color active" data-color="#d90429" style="background: #d90429;" title="Renaissance Red"></button>
+          <button class="color" data-color="#f4f5f7" style="background: #f4f5f7;" title="Absolute Zero White"></button>
+          <button class="color" data-color="#141518" style="background: #141518;" title="Nocturnal Black"></button>
+          <button class="color" data-color="#f5b800" style="background: #f5b800;" title="Nitro Yellow"></button>
+          <button class="color" data-color="#00509d" style="background: #00509d;" title="Stratosphere Blue"></button>
+        </div>
+        <h2>Wheels</h2>
+        <div class="wheel-panel">
+         <button class="wheel active" data-wheels="../assets/models/mk5_supra_wheels_rz.glb">RZ</button>
+         <button class="wheel" data-wheels="../assets/models/mk5_supra_wheels_new.glb">Facelift</button>
+        </div>
+      </div>
+    </div>
+    <div class="model-box">
+      <model-viewer 
+        id="mk5" 
+        src="../assets/models/mk5_supra_body.glb"
+        camera-controls
+        tone-mapping="neutral" 
+        shadow-intensity="1.29" 
+        exposure="0.88" 
+        shadow-softness="0.33" 
+        auto-rotate 
+        disable-pan
+        min-camera-orbit="auto 56deg auto" 
+        max-camera-orbit="auto 90deg auto">
+        <extra-model 
+          id="wheel-layer" 
+        src="../assets/models/mk5_supra_wheels_rz.glb">
+        </extra-model>
+      </model-viewer>
+    </div>
+  </div>
+</body>
+</html>

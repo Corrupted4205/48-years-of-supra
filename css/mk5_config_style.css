@@ -1,0 +1,160 @@
+    @font-face {
+     font-family: toyotaType;
+     src: url('../fonts/Toyota-Type.ttf');
+}
+
+    html {
+     height: 100%;
+}
+
+    body {
+     display: flex;
+     background-image: none;
+     background-color: #f7f7f7;
+     font-family: toyotaType, verdana;
+     text-align: center;
+     height: 100%;
+     width: 100%;
+     margin: 0;
+     padding: 0;
+     overflow-x: hidden;  
+     animation-name: body;
+     animation-duration: 1s;
+     animation-fill-mode: forwards;
+
+}
+
+    .exit {
+     position: fixed;
+     box-sizing: border-box;
+     z-index: 99;
+     height: 50px;
+     width: 100%;
+     background-color: #ffffff;
+     box-shadow: 0px 7px 19px 0px rgba(0, 0, 0, 0.20);
+     border-top: 1px solid gray;
+     border-bottom: 1px solid gray;
+     margin: auto;
+     padding-left: 20px;   
+     list-style: none;                      
+     display: flex;
+     align-items: center;
+     justify-content: flex-start;
+}
+
+    .exit a {
+     color: black;
+     text-decoration: none;
+     font-size: 20px;
+     transition-duration: 0.4s;
+}
+
+    .exit a:hover {
+     color: #d71920;
+}
+
+    .body-content {
+     display: flex;
+     box-sizing: border-box;
+     text-align: center;
+     height: 100%;
+     width: 100%;
+     margin: 30px 0 0 0;
+     flex-wrap: wrap;
+     justify-content: flex-start;
+}
+
+    .configurator-panel {
+     display: flex;
+     box-sizing: border-box;
+     background-color: #ffffff;
+     border-right: 1px solid black;
+     z-index: 10;
+     width: 25%;
+     height: 100%;
+     padding: 0;
+     position: fixed;
+     overflow: auto;
+     justify-content: flex-start;
+}
+
+    .configurator-content {
+     display: flex;
+     box-sizing: border-box;
+     background-color: none;
+     font-size: 20px;
+     text-align: left;
+     width: 100%;
+     padding: 0px 10px 25px 10px;
+     justify-content: flex-start;
+     flex-direction: column;
+}
+
+    .color-panel {
+     display: flex;
+     flex-direction: flex-start;
+     height: 60px;
+     width: 100%;
+     padding-left: 10px;
+     gap: 10px;
+}
+
+    .wheel-panel {
+     display: flex;
+     flex-direction: flex-start;
+     height: 60px;
+     width: 100%;
+     padding-left: 10px;
+     gap: 10px;
+}
+
+    .color {
+     width: 50px;
+     height: 50px;
+     border-radius: 10%;
+     border: 2px solid #ccc;
+     cursor: pointer;
+     transform: skewX(-20deg);
+     transition: transform 0.4s;
+}
+
+    .color:hover, .color.active {
+     transform: skewX(-20deg) scale(1.15);
+     border-color: #000;
+}
+
+    .model-box {
+     flex: 1;
+     height: 100%;
+     width: 75%;
+     overflow: hidden;
+ 
+}
+
+    .model-box model-viewer {
+     width: 100%;
+     height: 100%;
+     transform: translateX(13%);
+}
+
+    .wheel {
+     padding: 8px 30px;
+     border-radius: 10%;
+     border: 1px solid #ccc;
+     background: #f4f4f4;
+     font-weight: 600;
+     font-size: 20px;
+     cursor: pointer;
+     transform: skewX(-20deg);
+}
+
+    .wheel.active {
+     background: #111;
+     color: #fff;
+     border-color: #111;
+}
+
+    @keyframes body {
+     0% {opacity: 0;}
+     100% {opacity: 1;}
+}
